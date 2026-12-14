@@ -1,0 +1,22 @@
+[0.622s] Invoking command in '/home/trueman/ros2_ws/src/ros2-learning-journal/Week 1 Nodes Topics/turtle': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/trueman/ros2_ws/src/ros2-learning-journal/Week 1 Nodes Topics/build/turtle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/trueman/ros2_ws/src/ros2-learning-journal/Week 1 Nodes Topics/install/turtle/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/turtle build --build-base /home/trueman/ros2_ws/src/ros2-learning-journal/Week 1 Nodes Topics/build/turtle/build install --record /home/trueman/ros2_ws/src/ros2-learning-journal/Week 1 Nodes Topics/build/turtle/install.log --install-scripts $base/lib/turtle --single-version-externally-managed install_data
+[0.827s] running egg_info
+[0.843s] writing ../build/turtle/turtle.egg-info/PKG-INFO
+[0.843s] writing dependency_links to ../build/turtle/turtle.egg-info/dependency_links.txt
+[0.843s] writing entry points to ../build/turtle/turtle.egg-info/entry_points.txt
+[0.843s] writing requirements to ../build/turtle/turtle.egg-info/requires.txt
+[0.843s] writing top-level names to ../build/turtle/turtle.egg-info/top_level.txt
+[0.873s] reading manifest file '../build/turtle/turtle.egg-info/SOURCES.txt'
+[0.873s] adding license file 'LICENSE'
+[0.874s] writing manifest file '../build/turtle/turtle.egg-info/SOURCES.txt'
+[0.874s] running build
+[0.874s] running build_py
+[0.874s] running install
+[0.879s] running install_lib
+[0.894s] running install_data
+[0.894s] running install_egg_info
+[0.910s] removing '/home/trueman/ros2_ws/src/ros2-learning-journal/Week 1 Nodes Topics/install/turtle/lib/python3.12/site-packages/turtle-0.0.0-py3.12.egg-info' (and everything under it)
+[0.911s] Copying ../build/turtle/turtle.egg-info to /home/trueman/ros2_ws/src/ros2-learning-journal/Week 1 Nodes Topics/install/turtle/lib/python3.12/site-packages/turtle-0.0.0-py3.12.egg-info
+[0.911s] running install_scripts
+[1.014s] Installing turtle_circle_publisher script to /home/trueman/ros2_ws/src/ros2-learning-journal/Week 1 Nodes Topics/install/turtle/lib/turtle
+[1.015s] writing list of installed files to '/home/trueman/ros2_ws/src/ros2-learning-journal/Week 1 Nodes Topics/build/turtle/install.log'
+[1.036s] Invoked command in '/home/trueman/ros2_ws/src/ros2-learning-journal/Week 1 Nodes Topics/turtle' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/trueman/ros2_ws/src/ros2-learning-journal/Week 1 Nodes Topics/build/turtle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/trueman/ros2_ws/src/ros2-learning-journal/Week 1 Nodes Topics/install/turtle/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/turtle build --build-base /home/trueman/ros2_ws/src/ros2-learning-journal/Week 1 Nodes Topics/build/turtle/build install --record /home/trueman/ros2_ws/src/ros2-learning-journal/Week 1 Nodes Topics/build/turtle/install.log --install-scripts $base/lib/turtle --single-version-externally-managed install_data

@@ -1,0 +1,2 @@
+[console_scripts]
+turtle_circle_publisher = turtle.turtle_circle_publisher:main
